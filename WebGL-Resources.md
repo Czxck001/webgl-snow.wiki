@@ -1,3 +1,4 @@
 - [WebGL Tutorial (Youtube)](https://www.youtube.com/watch?v=kB0ZVUrI4Aw&t=383s)
 - [mdn/webgl-examples](https://github.com/mdn/webgl-examples)
 - [edankwan/The-Spirit](https://github.com/edankwan/The-Spirit)
+- [A minimalist three.js example](http://jsfiddle.net/bc5gykrn/)
