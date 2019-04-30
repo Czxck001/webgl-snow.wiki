@@ -2,3 +2,5 @@
 - [mdn/webgl-examples](https://github.com/mdn/webgl-examples)
 - [edankwan/The-Spirit](https://github.com/edankwan/The-Spirit)
 - [A minimalist three.js example](http://jsfiddle.net/bc5gykrn/)
+- [The Book of Shaders](https://thebookofshaders.com/)
+- [Creating a custom shader in Three.js](https://dev.to/maniflames/creating-a-custom-shader-in-threejs-3bhi)
